@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Salté Studio — thoughtful swimwear made for saltwater days.">
+  <title>Salté Studio — Made for the tide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Free shipping on orders over $120 <span>♡</span></div>
+  <header class="site-header">
+    <a class="logo" href="#">SALTÉ</a>
+    <nav aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#story">Our story</a><a href="#journal">Journal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" aria-label="Search">⌕</button>
+      <button class="bag-button" aria-label="Shopping bag, 0 items">Bag <span>0</span></button>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Summer, bottled</p>
+        <h1>Made for<br><em>the tide.</em></h1>
+        <p class="hero-intro">Soft, sun-soaked swimwear designed for long days, salty hair, and going wherever the water takes you.</p>
+        <a class="pill-button" href="#shop">Shop the drop <span>↗</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Surfer walking along a sunny beach with a surfboard">
+        <div class="sun-sticker">SPF<br><strong>50</strong><small>always</small></div>
+        <p class="image-note">Chase waves,<br>not trends.</p>
+      </div>
+      <div class="wave-line" aria-hidden="true"></div>
+    </section>
+
+    <section class="marquee" aria-label="Brand values">
+      <div>Ocean-minded <i>✺</i> Sun-seeking <i>✺</i> Made to move <i>✺</i> Ocean-minded <i>✺</i> Sun-seeking <i>✺</i></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">Fresh out of the water</p><h2>The summer edit</h2></div>
+        <a href="#shop">Shop all <span>↗</span></a>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image coral"><span class="badge">Bestseller</span><button class="quick-add" aria-label="Quick add the Rio top">Quick add +</button></div>
+          <div class="product-info"><div><h3>Rio Top</h3><p>Guava stripe</p></div><strong>$72</strong></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image blue"><span class="badge">New</span><button class="quick-add" aria-label="Quick add the Cove one piece">Quick add +</button></div>
+          <div class="product-info"><div><h3>Cove One Piece</h3><p>Sea glass</p></div><strong>$128</strong></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image yellow"><button class="quick-add" aria-label="Quick add the Soleil bottom">Quick add +</button></div>
+          <div class="product-info"><div><h3>Soleil Bottom</h3><p>Buttercup</p></div><strong>$68</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image" role="img" aria-label="Friends enjoying a day by the ocean"></div>
+      <div class="story-copy"><p class="eyebrow">Our kind of paradise</p><h2>Swim slow.<br>Stay salty.</h2><p>We make feel-good swimwear in small runs, using considered fabrics and shapes that move with you—not against you.</p><a href="#">Dive into our story <span>→</span></a><div class="shell">◡<br><small>SALT WATER<br>SOUL</small></div></div>
+    </section>
+
+    <section class="journal" id="journal">
+      <p class="eyebrow">Postcards from the coast</p><h2>Meet us by the water.</h2>
+      <div class="postcards"><div class="postcard p1"><span>BYRON BAY<br>28° S</span></div><div class="postcard p2"><span>AMALFI<br>40° N</span></div><div class="postcard p3"><span>OAHU<br>21° N</span></div></div>
+    </section>
+  </main>
+
+  <footer><div><a class="logo" href="#">SALTÉ</a><p>For ocean days & golden ways.</p></div><form><label for="email">A little sunshine in your inbox</label><div><input id="email" type="email" placeholder="Your email address" required><button>Join us →</button></div></form><p class="copyright">© 2026 Salté Studio</p></footer>
+  <div class="toast" role="status" aria-live="polite">Added to your beach bag ♡</div>
+  <script src="script.js"></script>
+</body>
+</html>
